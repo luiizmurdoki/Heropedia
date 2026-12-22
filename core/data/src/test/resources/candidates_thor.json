@@ -1,0 +1,90 @@
+{
+"results": {
+"bindings": [
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q717588"
+},
+"label": {
+"value": "Thor"
+},
+"n": {
+"value": "89"
+},
+"aliases": {
+"value": "Thor: God of Thunder|The Mighty Thor|Thor Odinson|Mighty Thor|Thor: Son of Asgard|Donald Blake|All-Father Odinson|All-Father Thor|Astonishing Thor|Don Blake|Odinson|Sigurd Jarlson|Unworthy Thor"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q4003185"
+},
+"label": {
+"value": "Thor"
+},
+"n": {
+"value": "2"
+},
+"aliases": {
+"value": "Thor Odinson|Ultimate Thor"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q24046102"
+},
+"label": {
+"value": "Thor"
+},
+"n": {
+"value": "10"
+},
+"aliases": {
+"value": "Thor Odinson"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q24046102"
+},
+"label": {
+"value": "Thor"
+},
+"n": {
+"value": "10"
+},
+"aliases": {
+"value": "Thor Odinson"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q42952"
+},
+"label": {
+"value": "Þórr"
+},
+"n": {
+"value": "12"
+},
+"aliases": {
+"value": "ᚦᚢᚱ|ᚦᛟᚾᚨᚱᚨᛉ|Donar|Ðunor|Thunor|Þórr|Þunor"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q42952"
+},
+"label": {
+"value": "Thor"
+},
+"n": {
+"value": "12"
+},
+"aliases": {
+"value": "ᚦᚢᚱ|ᚦᛟᚾᚨᚱᚨᛉ|Donar|Ðunor|Thunor|Þórr|Þunor"
+}
+}
+]
+}
+}
