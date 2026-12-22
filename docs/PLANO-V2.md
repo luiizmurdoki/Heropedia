@@ -57,7 +57,7 @@ Um servidor pequeno (por exemplo, Supabase Edge Functions) guarda as chaves, jun
 - [x] Código do servidor de pôsteres
 - [ ] Publicar o servidor com as chaves
 - [ ] Capas de quadrinhos
-- [ ] Biografias em português (a base é em inglês)
+- [x] Fichas em português: tradução própria e resumos da Wikipédia (`tools/fichas`)
 - [ ] Preparação para a loja: assinatura, política de privacidade, créditos do TMDB e do IGDB
 
 ## Ideias

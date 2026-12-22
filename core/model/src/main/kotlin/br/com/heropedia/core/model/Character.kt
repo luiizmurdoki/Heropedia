@@ -9,6 +9,9 @@ data class PowerStats(val values: Map<Attribute, Int>) {
     val total: Int get() = Attribute.entries.sumOf { this[it] }
 }
 
+/** Resumo em português, com o endereço do artigo de onde veio. */
+data class Biography(val text: String, val sourceUrl: String)
+
 data class Character(
     val id: Int,
     val name: String,
@@ -30,4 +33,7 @@ data class Character(
     val occupation: String? = null,
     val base: String? = null,
     val affiliation: String? = null,
+    /** Nome usado no Brasil, só quando é diferente do original. */
+    val brazilianName: String? = null,
+    val biography: Biography? = null,
 )

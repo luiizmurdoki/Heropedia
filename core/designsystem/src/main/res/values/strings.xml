@@ -25,7 +25,7 @@
     <string name="filter_heroes">Do bem</string>
     <string name="filter_villains">Do mal</string>
     <string name="filter_neutral">Neutros</string>
-    <string name="empty_search">Ninguém com esse nome neste universo. Tente o codinome em inglês, como “Spider-Man”.</string>
+    <string name="empty_search">Ninguém com esse nome neste universo. Confira a grafia ou tente o codinome em inglês, como “Spider-Man”.</string>
     <plurals name="results">
         <item quantity="one">%d personagem</item>
         <item quantity="other">%d personagens</item>
@@ -43,6 +43,8 @@
     <string name="about">Quem é</string>
     <string name="about_more">Ver tudo</string>
     <string name="about_less">Ver menos</string>
+    <string name="brazilian_name">No Brasil: %s</string>
+    <string name="biography_source">Fonte: Wikipédia (CC BY-SA 4.0)</string>
     <string name="aliases">Também conhecido como</string>
     <string name="place_of_birth">Nasceu em</string>
     <string name="first_appearance">Primeira aparição</string>
@@ -101,5 +103,5 @@
         <item quantity="one">%d obra marcada nas suas trilhas</item>
         <item quantity="other">%d obras marcadas nas suas trilhas</item>
     </plurals>
-    <string name="credits">Dados de personagens: superhero-api. Obras: Wikidata (CC0). App não oficial, sem vínculo com editoras ou estúdios.</string>
+    <string name="credits">Dados de personagens: superhero-api, em tradução própria. Resumos: Wikipédia em português (CC BY-SA 4.0). Obras: Wikidata (CC0). App não oficial, sem vínculo com editoras ou estúdios.</string>
 </resources>

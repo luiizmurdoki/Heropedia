@@ -1,7 +1,9 @@
 package br.com.heropedia.core.data.remote
 
+import br.com.heropedia.core.data.PortugueseSheet
 import br.com.heropedia.core.model.Alignment
 import br.com.heropedia.core.model.Attribute
+import br.com.heropedia.core.model.Biography
 import br.com.heropedia.core.model.Character
 import br.com.heropedia.core.model.PowerStats
 import kotlinx.serialization.Serializable
@@ -72,7 +74,11 @@ private fun String?.known(): String? =
 private fun List<String>.metric(): String? =
     getOrNull(1).known()?.takeUnless { it.startsWith("0 ") }
 
-fun CharacterDto.toModel() = Character(
+/**
+ * Com ficha em português, ela vale por inteiro: um campo ausente nela é um valor da base
+ * que foi descartado na tradução, e não um motivo para voltar ao inglês.
+ */
+fun CharacterDto.toModel(sheet: PortugueseSheet? = null) = Character(
     id = id,
     name = name,
     fullName = biography.fullName.known(),
@@ -95,15 +101,17 @@ fun CharacterDto.toModel() = Character(
     thumbnailUrl = images.md,
     imageUrl = images.lg,
     aliases = biography.aliases.mapNotNull { it.known() },
-    placeOfBirth = biography.placeOfBirth.known(),
-    firstAppearance = biography.firstAppearance.known(),
+    placeOfBirth = if (sheet != null) sheet.placeOfBirth else biography.placeOfBirth.known(),
+    firstAppearance = if (sheet != null) sheet.firstAppearance else biography.firstAppearance.known(),
     gender = appearance.gender.known(),
-    race = appearance.race.known(),
+    race = if (sheet != null) sheet.race else appearance.race.known(),
     height = appearance.height.metric(),
     weight = appearance.weight.metric(),
     eyeColor = appearance.eyeColor.known(),
     hairColor = appearance.hairColor.known(),
-    occupation = work.occupation.known(),
-    base = work.base.known(),
-    affiliation = connections.groupAffiliation.known(),
+    occupation = if (sheet != null) sheet.occupation else work.occupation.known(),
+    base = if (sheet != null) sheet.base else work.base.known(),
+    affiliation = if (sheet != null) sheet.affiliation else connections.groupAffiliation.known(),
+    brazilianName = sheet?.brazilianName?.takeIf { it != name },
+    biography = sheet?.bio?.let { Biography(it.text, it.url) },
 )

@@ -28,6 +28,18 @@ class CatalogTest {
     }
 
     @Test
+    fun `acha pelo nome brasileiro, com ou sem acento`() {
+        val storm = character(638, "Storm").copy(brazilianName = "Tempestade")
+        val panther = character(106, "Black Panther").copy(brazilianName = "Pantera Negra")
+        val captain = character(149, "Captain America").copy(brazilianName = "Capitão América")
+        val pool = all + storm + panther + captain
+        assertEquals(listOf(638), pool.search("tempestade").map { it.id })
+        assertEquals(listOf(149), pool.search("capitao america").map { it.id })
+        assertEquals(listOf(149), pool.search("Capitão").map { it.id })
+        assertEquals(listOf(106), pool.search("negra").map { it.id })
+    }
+
+    @Test
     fun `combina com o lado`() {
         assertEquals(listOf(370), all.search("", Alignment.VILLAIN).map { it.id })
         assertTrue(all.search("batman", Alignment.VILLAIN).isEmpty())

@@ -19,6 +19,7 @@ interface CharacterRepository {
 class DefaultCharacterRepository @Inject constructor(
     private val api: CharacterApi,
     private val cache: JsonFileCache,
+    private val sheets: PortugueseSheets,
 ) : CharacterRepository {
     private val mutex = Mutex()
     private var memory: List<Character>? = null
@@ -32,7 +33,8 @@ class DefaultCharacterRepository @Inject constructor(
         val serializer = ListSerializer(CharacterDto.serializer())
         val dtos = cache.read(KEY, serializer)
             ?: api.all().also { cache.write(KEY, serializer, it) }
-        return dtos.map { it.toModel() }
+        val portuguese = sheets.load()
+        return dtos.map { it.toModel(portuguese[it.id]) }
     }
 
     private companion object {

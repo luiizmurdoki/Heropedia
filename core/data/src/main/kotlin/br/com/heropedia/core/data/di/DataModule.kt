@@ -11,6 +11,7 @@ import br.com.heropedia.core.data.DataStoreUserRepository
 import br.com.heropedia.core.data.DefaultCharacterRepository
 import br.com.heropedia.core.data.DefaultWorksRepository
 import br.com.heropedia.core.data.JsonFileCache
+import br.com.heropedia.core.data.PortugueseSheets
 import br.com.heropedia.core.data.UserRepository
 import br.com.heropedia.core.data.WorksRepository
 import br.com.heropedia.core.data.remote.CharacterApi
@@ -72,6 +73,11 @@ internal object DataModule {
     @Singleton
     fun cache(@ApplicationContext context: Context, json: Json) =
         JsonFileCache(File(context.filesDir, "cache-v2"), json, Dispatchers.IO)
+
+    @Provides
+    @Singleton
+    fun portugueseSheets(@ApplicationContext context: Context, json: Json) =
+        PortugueseSheets(json, Dispatchers.IO) { context.assets.open("fichas-pt.json") }
 
     @Provides
     @Singleton

@@ -44,6 +44,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -64,6 +65,7 @@ import br.com.heropedia.core.designsystem.R
 import br.com.heropedia.core.designsystem.SecondaryButton
 import br.com.heropedia.core.designsystem.color
 import br.com.heropedia.core.designsystem.label
+import br.com.heropedia.core.model.Biography
 import br.com.heropedia.core.model.Character
 import br.com.heropedia.core.model.Loadable
 import br.com.heropedia.core.model.WorkType
@@ -215,6 +217,9 @@ private fun Cover(character: Character, favorite: Boolean, actions: CharacterAct
             character.fullName?.takeIf { it != character.name }?.let {
                 Text(it, style = MaterialTheme.typography.bodyLarge, color = HeroColors.TextMuted)
             }
+            character.brazilianName?.let {
+                Text(stringResource(R.string.brazilian_name, it), style = MaterialTheme.typography.bodyLarge)
+            }
             SecondaryButton(
                 stringResource(R.string.challenge),
                 actions.onChallenge,
@@ -279,6 +284,7 @@ private fun About(character: Character) {
                 .padding(horizontal = 18.dp, vertical = 16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
+            character.biography?.let { Summary(it, expanded) }
             facts.take(if (expanded) facts.size else COLLAPSED_FACTS).forEach { (label, value) ->
                 Column {
                     Text(stringResource(label), style = MaterialTheme.typography.bodySmall, color = HeroColors.TextMuted)
@@ -294,6 +300,28 @@ private fun About(character: Character) {
     }
 }
 
+/** A licença da Wikipédia pede crédito e link, por isso a fonte aparece mesmo com o texto recolhido. */
+@Composable
+private fun Summary(biography: Biography, expanded: Boolean) {
+    val uriHandler = LocalUriHandler.current
+    Column {
+        Text(
+            biography.text,
+            style = MaterialTheme.typography.bodyLarge,
+            maxLines = if (expanded) Int.MAX_VALUE else COLLAPSED_SUMMARY_LINES,
+            overflow = TextOverflow.Ellipsis,
+        )
+        // Sem navegador instalado, abrir o link lança exceção.
+        TextButton(
+            onClick = { runCatching { uriHandler.openUri(biography.sourceUrl) } },
+            contentPadding = PaddingValues(0.dp),
+        ) {
+            Text(stringResource(R.string.biography_source), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+private const val COLLAPSED_SUMMARY_LINES = 5
 private const val COLLAPSED_FACTS = 3
 
 @Composable

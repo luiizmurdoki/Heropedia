@@ -38,6 +38,7 @@ import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -59,7 +60,6 @@ import br.com.heropedia.core.model.Loadable
 import br.com.heropedia.core.model.Trail
 import br.com.heropedia.core.model.Work
 import br.com.heropedia.core.model.WorkType
-import java.util.Locale
 
 internal data class TrailStop(val work: Work, val firstOfYear: Boolean)
 
@@ -202,7 +202,7 @@ private fun WorkCard(work: Work, done: Boolean, here: Boolean, onToggleDone: () 
                 Text(stringResource(work.type.label), style = MaterialTheme.typography.labelMedium, color = work.type.color)
                 work.rating?.takeIf { it > 0 }?.let {
                     Text(
-                        "★ " + String.format(Locale.getDefault(), "%.1f", it),
+                        "★ " + String.format(LocalLocale.current.platformLocale, "%.1f", it),
                         style = MaterialTheme.typography.labelMedium,
                         color = HeroColors.Amber,
                     )

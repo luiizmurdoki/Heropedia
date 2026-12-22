@@ -9,3 +9,6 @@ captures/
 *.keystore
 *.jks
 .env
+/tools/fichas/all.json
+/tools/fichas/biografias*.json
+__pycache__/
