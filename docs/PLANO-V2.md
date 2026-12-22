@@ -1,6 +1,12 @@
 # Heropedia 2.0: análise e plano
 
-Estado: proposta. O design (A ou B) ainda não foi escolhido.
+Estado: design B (Cinema) escolhido e app reescrito. Faltam os pôsteres (servidor publicado com as chaves) e as capas de quadrinhos.
+
+O que mudou em relação à proposta:
+
+- Favoritos e progresso ficam no DataStore e o cache em arquivos JSON; o Room não foi necessário.
+- `core/network` e `core/database` viraram um módulo só, `core/data`.
+- A trilha usa filmes e séries com ID do TMDB, jogos com ID do IGDB e quadrinhos cadastrados no Wikidata.
 
 ## O que o app faz hoje
 
@@ -44,13 +50,15 @@ Um servidor pequeno (por exemplo, Supabase Edge Functions) guarda as chaves, jun
 
 ## Etapas
 
-1. Base nova: Gradle atual, Compose, design system da proposta escolhida
-2. Busca e ficha com os dados de personagem
-3. Servidor e seções de filmes, séries e jogos
-4. Quadrinhos
-5. Lottie e transições
-6. Arena e trilha do personagem
-7. Preparação para a loja: ícone, políticas, créditos das APIs
+- [x] Base nova: Gradle atual, Compose, design Cinema
+- [x] Busca e ficha com os dados de personagem
+- [x] Arena e trilha do personagem
+- [x] Animações Lottie próprias (`tools/lottie/gerar.py`)
+- [x] Código do servidor de pôsteres
+- [ ] Publicar o servidor com as chaves
+- [ ] Capas de quadrinhos
+- [ ] Biografias em português (a base é em inglês)
+- [ ] Preparação para a loja: assinatura, política de privacidade, créditos do TMDB e do IGDB
 
 ## Ideias
 

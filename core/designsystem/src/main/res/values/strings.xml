@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">Início</string>
+    <string name="tab_explore">Explorar</string>
+    <string name="tab_arena">Arena</string>
+    <string name="tab_collection">Coleção</string>
+
+    <string name="loading">Carregando</string>
+    <string name="back">Voltar</string>
+    <string name="retry">Tentar de novo</string>
+    <string name="error_characters">Não deu para carregar os personagens. Confira a internet e tente de novo.</string>
+    <string name="error_works">Não deu para buscar as obras agora. O serviço pode estar cheio; tente de novo em instantes.</string>
+
+    <string name="alignment_hero">Do bem</string>
+    <string name="alignment_villain">Do mal</string>
+    <string name="alignment_neutral">Neutro</string>
+
+    <string name="search_hint">Buscar no multiverso</string>
+    <string name="clear_search">Limpar busca</string>
+    <string name="featured_today">Em destaque hoje</string>
+    <string name="see_character">Ver ficha</string>
+    <string name="challenge">Desafiar</string>
+    <string name="popular">Os mais famosos</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_heroes">Do bem</string>
+    <string name="filter_villains">Do mal</string>
+    <string name="filter_neutral">Neutros</string>
+    <string name="empty_search">Ninguém com esse nome neste universo. Tente o codinome em inglês, como “Spider-Man”.</string>
+    <plurals name="results">
+        <item quantity="one">%d personagem</item>
+        <item quantity="other">%d personagens</item>
+    </plurals>
+
+    <string name="favorite_add">Guardar na coleção</string>
+    <string name="favorite_remove">Tirar da coleção</string>
+    <string name="powers">Poderes</string>
+    <string name="intelligence">Inteligência</string>
+    <string name="strength">Força</string>
+    <string name="speed">Velocidade</string>
+    <string name="durability">Resistência</string>
+    <string name="power">Poder</string>
+    <string name="combat">Combate</string>
+    <string name="about">Quem é</string>
+    <string name="about_more">Ver tudo</string>
+    <string name="about_less">Ver menos</string>
+    <string name="aliases">Também conhecido como</string>
+    <string name="place_of_birth">Nasceu em</string>
+    <string name="first_appearance">Primeira aparição</string>
+    <string name="publisher">Editora</string>
+    <string name="race">Espécie</string>
+    <string name="height_weight">Altura e peso</string>
+    <string name="occupation">Ocupação</string>
+    <string name="base">Base</string>
+    <string name="affiliation">Equipes</string>
+
+    <string name="trail">Trilha do personagem</string>
+    <string name="trail_progress">%1$d de %2$d no caminho</string>
+    <string name="trail_searching">Procurando filmes, games e quadrinhos…</string>
+    <string name="trail_empty">Ainda não achei obras ligadas a este personagem.</string>
+    <string name="trail_start">Por onde começar ↓</string>
+    <string name="trail_resume">Onde estou ↓</string>
+    <string name="trail_complete">Trilha completa!</string>
+    <string name="you_are_here">Você está aqui</string>
+    <string name="start_here">Comece por aqui</string>
+    <string name="no_year">s/d</string>
+    <string name="spoiler_hidden">Sinopse escondida. Toque para ver.</string>
+    <string name="works_all">Tudo</string>
+    <string name="works_films">Filmes</string>
+    <string name="works_series">Séries</string>
+    <string name="works_games">Games</string>
+    <string name="works_comics">HQs</string>
+    <string name="type_film">Filme</string>
+    <string name="type_series">Série</string>
+    <string name="type_game">Game</string>
+    <string name="type_comic">HQ</string>
+    <string name="mark_film">Já vi</string>
+    <string name="mark_game">Já joguei</string>
+    <string name="mark_comic">Já li</string>
+
+    <string name="arena_title">Arena</string>
+    <string name="arena_change">Trocar</string>
+    <string name="arena_shuffle">Sortear rival</string>
+    <string name="arena_bet">Em quem você aposta?</string>
+    <string name="arena_fight">Iniciar batalha</string>
+    <string name="arena_again">Nova batalha</string>
+    <string name="arena_share">Compartilhar</string>
+    <string name="arena_winner">%s venceu</string>
+    <string name="arena_draw">Empate!</string>
+    <string name="arena_draw_detail">Forças iguais em tudo.</string>
+    <string name="arena_score">%1$d a %2$d nos atributos. O que mais pesou: %3$s.</string>
+    <string name="arena_bet_right">Você acertou a aposta!</string>
+    <string name="arena_bet_wrong">Não foi desta vez para a sua aposta.</string>
+    <string name="arena_share_text">Na Arena do Heropedia, %1$s venceu %2$s. Você concorda?</string>
+    <string name="arena_share_draw">Na Arena do Heropedia, %1$s e %2$s empataram. Quem você acha que vence?</string>
+    <string name="arena_choose">Escolha quem luta</string>
+
+    <string name="collection_title">Coleção</string>
+    <string name="collection_empty">Toque no coração de um personagem para guardá-lo aqui.</string>
+    <string name="collection_explore">Explorar personagens</string>
+    <plurals name="collection_done">
+        <item quantity="one">%d obra marcada nas suas trilhas</item>
+        <item quantity="other">%d obras marcadas nas suas trilhas</item>
+    </plurals>
+    <string name="credits">Dados de personagens: superhero-api. Obras: Wikidata (CC0). App não oficial, sem vínculo com editoras ou estúdios.</string>
+</resources>

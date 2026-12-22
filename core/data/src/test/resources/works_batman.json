@@ -1,0 +1,171 @@
+{
+"results": {
+"bindings": [
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q74545"
+},
+"title": {
+"value": "Lego Batman: The Videogame"
+},
+"date": {
+"value": "2008-09-23T00:00:00Z"
+},
+"game": {
+"value": "lego-batman-the-videogame"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q112912"
+},
+"title": {
+"value": "Lego Batman 2: DC Super Heroes"
+},
+"date": {
+"value": "2012-01-01T00:00:00Z"
+},
+"game": {
+"value": "lego-batman-2-dc-super-heroes"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q116852"
+},
+"title": {
+"value": "Batman"
+},
+"date": {
+"value": "1989-01-01T00:00:00Z"
+},
+"film": {
+"value": "268"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q163872"
+},
+"title": {
+"value": "The Dark Knight"
+},
+"date": {
+"value": "2008-07-18T00:00:00Z"
+},
+"film": {
+"value": "155"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q166262"
+},
+"title": {
+"value": "Batman Begins"
+},
+"date": {
+"value": "2005-06-15T00:00:00Z"
+},
+"film": {
+"value": "272"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q35236980"
+},
+"title": {
+"value": "Batman: The Enemy Within"
+},
+"date": {
+"value": "2017-01-01T00:00:00Z"
+},
+"game": {
+"value": "batman-the-enemy-within"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q60771954"
+},
+"title": {
+"value": "Heroes Against Hunger"
+},
+"date": {
+"value": "1986-01-01T00:00:00Z"
+},
+"comic": {
+"value": "http://www.wikidata.org/entity/Q1004"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q810856"
+},
+"title": {
+"value": "The Adventures of Batman"
+},
+"date": {
+"value": "1968-09-14T00:00:00Z"
+},
+"series": {
+"value": "31749"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q136222349"
+},
+"title": {
+"value": "DC X Sonic the Hedgehog"
+},
+"date": {
+"value": "2025-03-01T00:00:00Z"
+},
+"comic": {
+"value": "http://www.wikidata.org/entity/Q1760610"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q178477"
+},
+"title": {
+"value": "World's Finest Comics"
+},
+"comic": {
+"value": "http://www.wikidata.org/entity/Q14406742"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q250036"
+},
+"title": {
+"value": "Liga da Justiça"
+},
+"date": {
+"value": "2001-11-17T00:00:00Z"
+},
+"series": {
+"value": "1618"
+}
+},
+{
+"w": {
+"value": "http://www.wikidata.org/entity/Q371440"
+},
+"title": {
+"value": "Batman: The Brave and the Bold"
+},
+"date": {
+"value": "2008-11-14T00:00:00Z"
+},
+"series": {
+"value": "15804"
+}
+}
+]
+}
+}

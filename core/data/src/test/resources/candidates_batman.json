@@ -1,0 +1,160 @@
+{
+"results": {
+"bindings": [
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q10264700"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "9"
+},
+"aliases": {
+"value": "Bruce Wayne"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q39075549"
+},
+"label": {
+"value": "Bruce Wayne"
+},
+"n": {
+"value": "1"
+},
+"aliases": {
+"value": "The Batman"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q57394119"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "5"
+},
+"aliases": {
+"value": "Bruce Wayne|Batfleck"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q64658410"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "100"
+},
+"aliases": {
+"value": "Bruce Wayne"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q78607187"
+},
+"label": {
+"value": "Bruce Wayne"
+},
+"n": {
+"value": "4"
+},
+"aliases": {
+"value": "Batman|Bruce Wayne (The Dark Knight trilogy)"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q94496874"
+},
+"label": {
+"value": "Bruce Wayne"
+},
+"n": {
+"value": "4"
+},
+"aliases": {
+"value": "Batman"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q111269917"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "3"
+},
+"aliases": {
+"value": "Bruce Wayne"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q2695156"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "196"
+},
+"aliases": {
+"value": "Bat-Man|Caped Crusader|Matches Malone|Mordecai Wayne|Sir Hemingford Grey|the Bat|the Bat-Man|the Batman|the Caped Crusader|the Dark Knight|the Insider|the World's Greatest Detective|Wayne, Bruce|Bruce Wayne"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q2695156"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "196"
+},
+"aliases": {
+"value": "Bat-Man|Caped Crusader|Matches Malone|Mordecai Wayne|Sir Hemingford Grey|the Bat|the Bat-Man|the Batman|the Caped Crusader|the Dark Knight|the Insider|the World's Greatest Detective|Wayne, Bruce|Bruce Wayne"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q3636199"
+},
+"label": {
+"value": "Batman"
+},
+"n": {
+"value": "1"
+},
+"aliases": {
+"value": "Bruce Wayne|Batman of Earth-Two|Earth-Two Batman"
+}
+},
+{
+"c": {
+"value": "http://www.wikidata.org/entity/Q3645503"
+},
+"label": {
+"value": "Bruce Wayne"
+},
+"n": {
+"value": "3"
+},
+"aliases": {
+"value": ""
+}
+}
+]
+}
+}
